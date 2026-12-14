@@ -1,0 +1,169 @@
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page Background */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    color: white;
+}
+
+/* Main Container */
+.container {
+    width: 100%;
+    max-width: 750px;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Header */
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+
+/* Navigation */
+.tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+button {
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    background: #334155;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #6366f1;
+    transform: translateY(-2px);
+}
+
+.tab-btn.active {
+    background: #6366f1;
+}
+
+/* Feature Sections */
+.tab-content {
+    display: none;
+    padding: 30px 15px;
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 15px;
+    min-height: 260px;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+h2 {
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+/* Digital Clock */
+#time {
+    font-size: clamp(40px, 10vw, 70px);
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #a5b4fc;
+    margin: 15px 0;
+}
+
+#ampm {
+    font-size: 22px;
+    color: #facc15;
+    margin-bottom: 15px;
+}
+
+#date {
+    font-size: 18px;
+    color: #cbd5e1;
+}
+
+/* Stopwatch and Timer Displays */
+#stopwatchDisplay,
+#timerDisplay {
+    font-size: 48px;
+    font-weight: bold;
+    color: #86efac;
+    margin: 25px 0;
+    letter-spacing: 2px;
+}
+
+/* Input Fields */
+input {
+    padding: 12px;
+    margin: 10px;
+    border: 1px solid #64748b;
+    border-radius: 8px;
+    background: #1e293b;
+    color: white;
+    font-size: 16px;
+    max-width: 100%;
+}
+
+input::placeholder {
+    color: #cbd5e1;
+}
+
+/* Alarm Status */
+#alarmStatus {
+    margin: 20px 0;
+    color: #facc15;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px 12px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .tabs {
+        gap: 7px;
+    }
+
+    button {
+        padding: 10px 13px;
+        font-size: 13px;
+    }
+
+    #time {
+        letter-spacing: 1px;
+    }
+
+    #stopwatchDisplay,
+    #timerDisplay {
+        font-size: 36px;
+    }
+}
