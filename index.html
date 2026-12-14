@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Digital Clock</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Smart Digital Clock</h1>
+            <p>Your Personal Time Manager</p>
+        </header>
+
+        <!-- Navigation Buttons -->
+        <nav class="tabs">
+            <button class="tab-btn active" data-tab="clock">
+                Clock
+            </button>
+
+            <button class="tab-btn" data-tab="alarm">
+                Alarm
+            </button>
+
+            <button class="tab-btn" data-tab="stopwatch">
+                Stopwatch
+            </button>
+
+            <button class="tab-btn" data-tab="timer">
+                Timer
+            </button>
+        </nav>
+
+        <!-- Digital Clock Section -->
+        <section id="clock" class="tab-content active">
+
+            <h2>Current Time</h2>
+
+            <div id="time">00:00:00</div>
+
+            <div id="ampm">AM</div>
+
+            <div id="date">Loading date...</div>
+
+        </section>
+
+        <!-- Alarm Section -->
+        <section id="alarm" class="tab-content">
+
+            <h2>Set Alarm</h2>
+
+            <input type="time" id="alarmTime">
+
+            <button id="setAlarmBtn">Set Alarm</button>
+
+            <p id="alarmStatus">No alarm set</p>
+
+            <button id="stopAlarmBtn">Stop Alarm</button>
+
+        </section>
+
+        <!-- Stopwatch Section -->
+        <section id="stopwatch" class="tab-content">
+
+            <h2>Stopwatch</h2>
+
+            <div id="stopwatchDisplay">00:00:00</div>
+
+            <button id="startBtn">Start</button>
+
+            <button id="pauseBtn">Pause</button>
+
+            <button id="resetBtn">Reset</button>
+
+        </section>
+
+        <!-- Countdown Timer Section -->
+        <section id="timer" class="tab-content">
+
+            <h2>Countdown Timer</h2>
+
+            <input type="number" id="minutes"
+                   placeholder="Enter minutes" min="0">
+
+            <input type="number" id="seconds"
+                   placeholder="Enter seconds" min="0" max="59">
+
+            <div id="timerDisplay">00:00</div>
+
+            <button id="startTimerBtn">Start Timer</button>
+
+            <button id="pauseTimerBtn">Pause</button>
+
+            <button id="resetTimerBtn">Reset</button>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
